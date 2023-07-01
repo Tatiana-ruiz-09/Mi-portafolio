@@ -1,7 +1,7 @@
 //import logo from './logo.svg';
 import './App.css';
-import Nav from './Nav/nav';
 import Home from './Home/home';
+import { Nav } from './Nav/nav';
 
 function App() {
   return (

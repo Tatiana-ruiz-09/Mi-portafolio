@@ -6,22 +6,25 @@ import { ReactComponent as ResumeSVG } from './icons/resume.svg';
 import { ReactComponent as SkillsSVG } from './icons/skills.svg';
 import { ReactComponent as PortafolioSVG } from './icons/portafolio.svg';
 import { ReactComponent as ContactSVG } from './icons/contact.svg';
+import { Idioma } from '../idioma';
 
 function Nav() {
+    
     return (
-        <>
+        <>        
             <div className='nav-bar'>
                 <ul>
-                    <li> <a href="/home"><HomeSVG fill={"white"}/></a> </li>
-                    <li> <a href="/about"><UserSVG fill={"white"}/></a> </li>
-                    <li> <a href="/resume"><ResumeSVG fill={"white"}/></a> </li>
-                    <li> <a href="/skills"><SkillsSVG fill={"white"}/></a> </li>
-                    <li> <a href="/portafolio"><PortafolioSVG fill={"white"}/></a> </li>
-                    <li> <a href="/contact"><ContactSVG fill={"white"}/></a> </li>
+                    <li> <a href="/home"><HomeSVG fill={"white"} /></a> </li>
+                    <li> <a href="/about"><UserSVG fill={"white"} /></a> </li>
+                    <li> <a href="/resume"><ResumeSVG fill={"white"} /></a> </li>
+                    <li> <a href="/skills"><SkillsSVG fill={"white"} /></a> </li>
+                    <li> <a href="/portafolio"><PortafolioSVG fill={"white"} /></a> </li>
+                    <li> <a href="/contact"><ContactSVG fill={"white"} /></a> </li>
                 </ul>
             </div>
+            <Idioma/>
         </>
     );
 }
 
-export default Nav;
+export {Nav};
