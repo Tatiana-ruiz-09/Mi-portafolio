@@ -2,12 +2,13 @@
 import './App.css';
 import Home from './Home/home';
 import { Nav } from './Nav/nav';
+import { Skills } from './Skills/skills';
 
 function App() {
   return (
     <>
     <Nav/>
-    <Home/>
+    <Skills/>
     </>
   );
 }
